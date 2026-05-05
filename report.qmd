@@ -1,0 +1,172 @@
+---
+## Author
+author:
+  name: Ши Иван Юанович
+  degrees: DSc
+  orcid: 0000-0002-0877-7063
+  email: 1032252362@rudn.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+
+## Title
+title: "Курс "Введение в Linux!""
+subtitle: "Модуль 1"
+license: "CC BY"
+---
+
+# Цель работы
+
+Пройти курс "Введение в Linux!"
+
+# Задание
+
+Выполнить Модуль 1
+
+# Выполнение 1 Модуля
+
+## Общая информация о курсе
+
+([рис. @fig-001]).
+
+![](image/1.png){#fig-001 width=70%}
+
+([рис. @fig-002]).
+
+![](image/2.png){#fig-002 width=70%}
+
+## Как установить Linux
+
+([рис. @fig-003]).
+
+![](image/3.png){#fig-003 width=70%}
+
+([рис. @fig-004]).
+
+![](image/4.png){#fig-004 width=70%}
+
+([рис. @fig-005]).
+
+![](image/5.png){#fig-005 width=70%}
+
+## Осваиваем Linux
+
+([рис. @fig-006]).
+
+![](image/6.png){#fig-006 width=70%}
+
+([рис. @fig-007]).
+
+![](image/7.png){#fig-007 width=70%}
+
+([рис. @fig-008]).
+
+![](image/8.png){#fig-008 width=70%}
+
+([рис. @fig-009]).
+
+![](image/9.png){#fig-009 width=70%}
+
+## Terminal: основы
+
+([рис. @fig-010]).
+
+![](image/10.png){#fig-010 width=70%}
+
+([рис. @fig-011]).
+
+![](image/11.png){#fig-011 width=70%}
+
+([рис. @fig-012]).
+
+![](image/12.png){#fig-012 width=70%}
+
+([рис. @fig-013]).
+
+![](image/13.png){#fig-013 width=70%}
+
+([рис. @fig-014]).
+
+![](image/14.png){#fig-014 width=70%}
+
+## Запуск исполняемых файлов
+
+([рис. @fig-015]).
+
+![](image/15.png){#fig-015 width=70%}
+
+([рис. @fig-016]).
+
+![](image/16.png){#fig-016 width=70%}
+
+([рис. @fig-017]).
+
+![](image/17.png){#fig-017 width=70%}
+
+## Ввод / вывод
+
+([рис. @fig-018]).
+
+![](image/18.png){#fig-018 width=70%}
+
+([рис. @fig-019]).
+
+![](image/19.png){#fig-019 width=70%}
+
+([рис. @fig-020]).
+
+![](image/20.png){#fig-020 width=70%}
+
+## Скачивание файлов из интернета
+
+([рис. @fig-021]).
+
+![](image/21.png){#fig-021 width=70%}
+
+([рис. @fig-022]).
+
+![](image/22.png){#fig-022 width=70%}
+
+([рис. @fig-023]).
+
+![](image/23.png){#fig-023 width=70%}
+
+## Работа с архивами 
+
+([рис. @fig-024]).
+
+![](image/24.png){#fig-024 width=70%}
+
+([рис. @fig-025]).
+
+![](image/25.png){#fig-025 width=70%}
+
+([рис. @fig-026]).
+
+![](image/26.png){#fig-026 width=70%}
+
+## Поиск файлов и слов в файлах
+
+([рис. @fig-027]).
+
+![](image/27.png){#fig-027 width=70%}
+
+([рис. @fig-028]).
+
+![](image/28.png){#fig-028 width=70%}
+
+([рис. @fig-029]).
+
+![](image/29.png){#fig-029 width=70%}
+
+# Выводы
+
+Прошёл Модуль 1 курса stepik "Введение в Linux!"
+
+# Список литературы{.unnumbered}
+
+::: {#refs}
+:::
